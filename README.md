@@ -10,3 +10,10 @@ Repo with my template to generate a Bazel C++23 project using Copier.
 
   `uv tool install copier` or `brew install copier`
 
+## Usage
+
+```bash
+# copier copy path/to/project/template path/to/destination
+copier copy https://github.com/gerzin/bazel-cpp-template.git my-cpp-project
+```
+
