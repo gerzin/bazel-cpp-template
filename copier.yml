@@ -2,3 +2,7 @@ project_name:
   type: str
   help: What is the name of the project?
 
+module_name:
+  type: str
+  help: What is the name of the main module?
+  default: "{{ project_name }}"
