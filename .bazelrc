@@ -1,6 +1,6 @@
 ########################
 # Import bazelrc presets
-import %workspace%/tools/bazelrc.bazelrc
+try-import %workspace%/tools/bazelrc.bazelrc
 
 ########################
 # Project-specific flags

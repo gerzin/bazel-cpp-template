@@ -1,0 +1,6 @@
+load("@bazelrc-preset.bzl", "bazelrc_preset")
+
+# bazel run //tools:preset.update
+bazelrc_preset(
+    name = "preset",
+)
